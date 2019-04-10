@@ -4,5 +4,5 @@
 
 ***
 
-PHE is a 'progressive hash encoder'
-PHEPY is the python implementation of PHE
+* PHE is a 'progressive hash encoder'
+* PHEPY is the python implementation of PHE
